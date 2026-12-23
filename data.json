@@ -1,0 +1,1002 @@
+{
+  "brand": "LAIMAS ZIEDU PASAULE",
+  "tagline": "Ziemciešu, vasaras puķu un stādu katalogs",
+  "intro": "Mūsu dārzā — katrs zieds tiek audzēts ar rūpēm, pacietību un mīlestību pret skaistumu. Tie nav tikai ziedi — tie ir stāsti, krāsas un sajūtas, kas ienāk jūsu mājās.",
+  "plants": [
+    {
+      "name": "Primula denticulata — zobainā prīmula",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Daudzgadīga pavasara prīmula ar lodveida ziedkopām. Patīk vienmērīgi mitra, trūdvielām bagāta augsne; saule vai pusēna, ja augsne neizžūst.",
+      "image": "images/image2.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs, lodveida ziedkopā",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām līdz daļēji noēnotām vietām",
+        "Pielietojums": "Dobēm, dabiskāka tipa stādījumiem, mitrākām vietām"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Primula vialii ‘Red and Rose’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Īpaša prīmulas suga ar stāvām vārpveida ziedkopām: sarkani pumpuri atveras violeti rozā ziedos. Dod priekšroku vēsai, mitrai, bet drenētai augsnei un pusēnai.",
+      "image": "images/image3.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vārpveida, vienkāršs",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Pusēna; vēsa vieta",
+        "Pielietojums": "Dobēm, mitrākām pusēnas vietām"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Primula elatior ‘Crescendo F1’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Dižās prīmulas F1 sērija ar stāvu augumu un lieliem, vienkāršiem ziediem. Sērijā ir vairāki krāsu varianti; piemērota dobēm un jauktiem traukiem. Audzēt saulē vai pusēnā, uzturot augsni vienmērīgi mitru.",
+      "image": "images/image4.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs",
+        "Auga tips": "Ziemciete / divgadīga kultūra atkarībā no audzēšanas cikla",
+        "Gaisma": "Saule līdz pusēna",
+        "Pielietojums": "Dobēm, jauktiem podiem, akmensdārziem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Delphinium ‘Chantay’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Dārza delfīnija ar blīvām, izteiksmīgām ziedu vārpām. Vislabāk aug saulē, auglīgā, dziļi ielabotā un labi drenētā augsnē. Augstiem ziedkātiem vajadzīgs balsts un aizsardzība pret vēju.",
+      "image": "images/image5.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Pildīts vai daļēji pildīts, vārpās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām, no stipra vēja pasargātām vietām",
+        "Pielietojums": "Dobēm, grieztiem ziediem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Delphinium cultorum ‘Magic Fountains White / Dark Blue’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompaktāka dārza delfīniju sērija ar stāvām ziedu vārpām. Nepieciešama saule, auglīga augsne, vienmērīgs mitrums bez stāvoša ūdens un aizsardzība pret vēju.",
+      "image": "images/image6.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs vai pildīts, vārpās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, grieztiem ziediem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Delphinium grandiflorum ‘Ocean Pink’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Lielziedu delfīniju grupas rozā šķirne. Parasti zemāka un smalkākas formas nekā augstās dārza delfīnijas. Stādīt saulē, labi drenētā augsnē; izvairīties no ilgstoša slapjuma ziemā.",
+      "image": "images/image7.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs, atsevišķos ziedos",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, akmensdārziem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Delphinium cultorum ‘Magic Fountains Lilac Pink’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Magic Fountains sērijas delfīnija ar ceriņrozā ziedu toni. Auglīga, mitrumu saglabājoša, bet drenēta augsne; saule un balsts vējainās vietās.",
+      "image": "images/image8.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vārpās, vienkāršs vai pildīts",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, grieztiem ziediem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Delphinium consolida ‘Qis Carmine’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Viengadīgā delfīnija jeb dārza cīrulītis ar karmīnsarkanu ziedu toni. Sēj saulainā vietā, vieglā, labi drenētā augsnē; piemērota griezto ziedu dobēm.",
+      "image": "images/image9.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs, vārpās",
+        "Auga tips": "Viengadīga",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, grieztiem ziediem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Delphinium ‘Magic Fountains Dark Blue / White Bee’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Magic Fountains sērijas delfīnija ar tumši ziliem ziediem un gaišu kontrastējošu centru. Nepieciešama saule, auglīga augsne, regulāra laistīšana sausumā un balsts.",
+      "image": "images/image10.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vārpās, vienkāršs vai pildīts",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, grieztiem ziediem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Astilbe arendsii ‘Astary White’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Balta, ap 40 cm augsta ziemciete; mammas lapā norādīta salcietība −28 līdz −35 °C un piemērotība ēnainām un daļēji noēnotām vietām. Astilbēm vajadzīga trūdvielām bagāta, pastāvīgi mitra, bet drenēta augsne.",
+      "image": "images/image11.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Pūkainas, skarainas ziedkopas",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Ēnainām un daļēji noēnotām vietām",
+        "Pielietojums": "Dobēm, ēnainām apmalēm, podiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Astilbe arendsii ‘Astary Rose’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Rozā Arendsa astilbe ar spalvainām, stāvām ziedkopām. Piemērota pusēnai un ēnainām dobēm, ja augsne vasarā saglabā mitrumu. Cerus var dalīt, kad tie sabiezē.",
+      "image": "images/image12.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Pūkainas, skarainas ziedkopas",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Pusēnai un ēnai",
+        "Pielietojums": "Dobēm, ēnainām apmalēm"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Echinacea purpurea ‘Minibelle’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompakta purpursarkanās ehinācijas šķirne ar izteiktu centrālo konusu un starveida ziedlapām. Saulaina vieta, dziļa, labi drenēta augsne; pēc iesakņošanās panes īslaicīgāku sausumu.",
+      "image": "images/image13.jpg",
+      "details": {
+        "Krāsa": "Tumšāks centrālais konuss",
+        "Zieda forma": "Vienkāršs",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, apputeksnētāju dārziem, grieztiem ziediem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Echinacea purpurea ‘Sunny Days Ruby’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Rubīnsarkana ehinācija ar pilnīgāku zieda centru. Stādīt pilnā saulē, labi drenētā augsnē. Noziedējušo ziedu nogriešana pagarina dekorativitāti; daļu sēklu galviņu var atstāt putniem.",
+      "image": "images/image14.jpg",
+      "details": {
+        "Krāsa": "Tumšs konuss",
+        "Zieda forma": "Pildīts / daļēji pildīts atkarībā no šķirnes",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, grieztiem ziediem, apputeksnētājiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Echinacea ‘Doubledecker’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Neparasta ehinācija, kurai zieda centrā veidojas papildu ziedlapu vainags, radot divstāvu efektu. Saulmīle; vajadzīga labi drenēta augsne. Jauni augi ne vienmēr pirmajā gadā parāda pilnu šķirnes pazīmi.",
+      "image": "images/image15.jpg",
+      "details": {
+        "Krāsa": "Tumšs konuss un otrs ziedlapu vainags",
+        "Zieda forma": "Divstāvu / pildīts",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, apputeksnētāju dārziem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Echinacea ‘PollyNation Orange Red Coneflower’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Oranžsarkanu toņu ehinācija ar konisku centrālo diskus un starveida ziedlapām. Stādīt saulē, drenētā augsnē; piemērota apputeksnētāju dobēm.",
+      "image": "images/image16.jpg",
+      "details": {
+        "Krāsa": "Tumšs konuss",
+        "Zieda forma": "Vienkāršs vai daļēji pildīts",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, apputeksnētāju stādījumiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Echinacea ‘PollyNation Yellow’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Dzeltenziedu ehinācija, kas piemērota saulainām ziemciešu dobēm. Nepieciešama laba drenāža; izvairīties no smagas, ziemā pārmitras augsnes.",
+      "image": "images/image17.jpg",
+      "details": {
+        "Krāsa": "Tumšs konuss",
+        "Zieda forma": "Vienkāršs vai daļēji pildīts",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, apputeksnētājiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Gypsophila paniculata ‘Festival Pink Lady’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompakta skarainā ģipsene ar smalkiem rozā ziediem gaisīgās skarās. Vajadzīga pilna saule, viegla un ļoti labi drenēta augsne; necieš ziemas slapjumu.",
+      "image": "images/image18.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Sīki, vienkārši, skarās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, grieztiem ziediem, kompozīcijām"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Gypsophila paniculata ‘Snowflake’ — skarainā ģipsene",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Balti, sīki ziedi veido gaisīgu, mākoņveidīgu ceru. Stādīt saulē, sausākā, labi drenētā augsnē. Nepārlaistīt; ziemā īpaši svarīga drenāža.",
+      "image": "images/image19.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Sīki, vienkārši, skarās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, grieztiem ziediem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Gypsophila paniculata ‘Summer Sparkles’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Skarainās ģipsenes šķirne ar smalku, gaisīgu ziedēšanu. Piemērota saulainai vietai, vieglai, labi drenētai augsnei un griezto ziedu kompozīcijām.",
+      "image": "images/image19.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Sīki, vienkārši, skarās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, grieztiem ziediem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Veronica spicata ‘Veronique Blue 2024’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Vārpu veronika ar stāvām zilām ziedkopām. Saulaina vieta, vidēji auglīga, labi drenēta augsne; pēc pirmās ziedēšanas apgriešana var veicināt atkārtotu ziedēšanu.",
+      "image": "images/image20.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Vārpveida",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, apmalēm, apputeksnētājiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Veronica spicata ‘Veronique Pink 2024’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Vārpu veronikas rozā variants. Kopšana: saule, laba drenāža un mērena laistīšana. Pēc noziedēšanas ziedkātus var nogriezt.",
+      "image": "images/image21.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Vārpveida",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, apmalēm"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Lupinus polyphyllus ‘Legendary Mix’ — lupīna",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Daudzgadīga lupīna ar stāvām ziedu vārpām un plaukstveidīgām lapām. Maisījumā var būt vairākas krāsas. Vislabāk aug saulē, labi drenētā, viegli skābā augsnē; necieš ilgstoši slapjas saknes.",
+      "image": "images/image22.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vārpveida, vienkāršs",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, lauku stila dārziem, grieztiem ziediem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Achillea millefolium ‘Desert Eve Red’ — pelašķis",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompakts pelašķis ar sarkanu ziedu vairogu veida ziedkopām un smalki dalītu lapojumu. Vislabāk aug saulē, sausākā, labi drenētā augsnē. Pēc iesakņošanās panes sausumu.",
+      "image": "images/image16.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Sīki kurvīši plakanās ziedkopās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, sausākiem stādījumiem, apputeksnētājiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Phlox paniculata ‘Early Red’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Vasaras flokss ar sarkaniem ziediem plakanās, kupolveida ziedkopās. Patīk saule vai viegla pusēna, auglīga, vienmērīgi mitra augsne un laba gaisa cirkulācija. Laistīt pie saknēm, lai mazinātu miltrasas risku.",
+      "image": "images/image5.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Vienkāršs, kupolveida ziedkopās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saule vai viegla pusēna",
+        "Pielietojums": "Dobēm, grieztiem ziediem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Phlox paniculata ‘Flame White Imp’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompaktās ‘Flame’ grupas baltais vasaras flokss. Piemērots dobju priekšplānam un traukiem. Nepieciešama saule vai viegla pusēna, auglīga augsne un vienmērīgs mitrums.",
+      "image": "images/image8.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Vienkāršs, kupolveida ziedkopās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saule vai viegla pusēna",
+        "Pielietojums": "Dobēm, podiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Phlox paniculata ‘Flame La Creme Pink’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompakts vasaras flokss ar maigi rozā/krēmīgi rozā ziedu toni. Auglīga, mitrumu saglabājoša, bet drenēta augsne; saule vai viegla pusēna.",
+      "image": "images/image8.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Vienkāršs, kupolveida ziedkopās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saule vai viegla pusēna",
+        "Pielietojums": "Dobēm, podiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Phlox paniculata ‘Adessa Compact Rose’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompakts rozā vasaras flokss. Piemērots nelielām dobēm un konteineriem. Stādīt saulē vai vieglā pusēnā, uzturēt vienmērīgu mitrumu un gaisa cirkulāciju.",
+      "image": "images/image8.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Vienkāršs, kupolveida ziedkopās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saule vai viegla pusēna",
+        "Pielietojums": "Dobēm, podiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Monarda ‘Melua Appleblossom’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Monarda ar maigi rozā ziediem. Patīk saule vai viegla pusēna un auglīga, mitrumu saglabājoša augsne. Nodrošināt gaisa cirkulāciju, jo monardas var slimot ar miltrasu.",
+      "image": "images/image9.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Kārtojumā ap galviņu, spuraini",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saule vai pusēna",
+        "Pielietojums": "Dobēm, apputeksnētājiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Monarda ‘Pocahontas Red’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Monarda ar sarkaniem līdz purpursarkaniem ziediem. Piemērota saulainai vietai, mitrumu saglabājošai augsnei un apputeksnētāju dobēm. Nepārblīvēt stādījumu.",
+      "image": "images/image9.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Spuraini ziedi galviņās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saule vai pusēna",
+        "Pielietojums": "Dobēm, apputeksnētājiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Monarda didyma ‘Leading Lady Plum’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompakta, agrāk ziedoša monarda ar plūmju/purpura toņa ziediem. Saulaina vai viegli noēnota vieta, auglīga, mitra augsne; laba gaisa cirkulācija mazina miltrasas risku.",
+      "image": "images/image9.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Spuraini ziedi galviņās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saule vai pusēna",
+        "Pielietojums": "Dobēm, apputeksnētājiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Buddleja davidii ‘Little Rockstars Red’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompakta vasaras ceriņu šķirne ar sarkanīgi violetām ziedkopām. Vislabāk aug siltā, saulainā vietā un labi drenētā augsnē. Pavasarī apgriež, jo budlejas zied uz jaunajiem dzinumiem.",
+      "image": "images/image12.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Sīki ziedi garās vārpās",
+        "Auga tips": "Krūms",
+        "Gaisma": "Saulainām, siltām vietām",
+        "Pielietojums": "Dobēm, apputeksnētāju dārziem"
+      },
+      "safety": "",
+      "category": "Krūmi un aromātiskie augi"
+    },
+    {
+      "name": "Kniphofia uvaria — knifofija",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Daudzgadīga ziemciete ar stāvām, lāpām līdzīgām ziedkopām oranžos, sarkanos vai dzeltenos toņos. Nepieciešama pilna saule un labi drenēta augsne; ziemas mitrums var būt lielāks risks nekā aukstums.",
+      "image": "images/image16.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Stāva, cilindriska ziedkopa",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām, siltām vietām",
+        "Pielietojums": "Dobēm, akcenta stādījumiem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Weigela florida ‘Nana Variegata’ — krāšņā veigēla",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompakts lapu krūms ar zaļām lapām un gaišu apmali; pavasara beigās/vasaras sākumā veido rozā zvanveida ziedus. Saule vai gaiša pusēna, mēreni mitra, drenēta augsne.",
+      "image": "images/image4.jpg",
+      "details": {
+        "Krāsa": "Zaļa ar krēmīgu lapu malu",
+        "Zieda forma": "Zvanveida",
+        "Auga tips": "Krūms",
+        "Gaisma": "Saule vai gaiša pusēna",
+        "Pielietojums": "Dzīvžogiem, dobēm, soliterstādījumam"
+      },
+      "safety": "",
+      "category": "Krūmi un aromātiskie augi"
+    },
+    {
+      "name": "Thymus praecox ‘Red Carpet’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Zems, ložņājošs timiāns ar sīkiem rozīgi sarkaniem ziediem, veido paklāju. Vajadzīga pilna saule, sausa līdz vidēji mitra, ļoti labi drenēta augsne. Necieš ziemas slapjumu.",
+      "image": "images/image22.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Sīki, divlūpaini ziedi",
+        "Auga tips": "Ziemciete / puskrūms",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Akmensdārziem, apmalēm, starp akmeņiem"
+      },
+      "safety": "",
+      "category": "Krūmi un aromātiskie augi"
+    },
+    {
+      "name": "Thymus praecox ‘Albiflorus’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Zems ložņājošs timiāns ar baltiem ziediem. Audzēt saulē, sausā, akmeņainā vai smilšainā, labi drenētā augsnē.",
+      "image": "images/image22.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Sīki, divlūpaini ziedi",
+        "Auga tips": "Ziemciete / puskrūms",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Akmensdārziem, apmalēm"
+      },
+      "safety": "",
+      "category": "Krūmi un aromātiskie augi"
+    },
+    {
+      "name": "Verbena hybrida ‘Verino Early Mix’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Vasaras verbēnu hibrīdu maisījums ar dažādu krāsu ziediem, parasti kompaktā augumā. Vislabāk zied saulē, siltā vietā un labi drenētā substrātā. Traukos regulāri laistīt un mēslot; sargāt no salnām.",
+      "image": "images/image21.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Nelieli ziedi čemuros",
+        "Auga tips": "Viengadīga",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, balkona kastēm, dobēm"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Scaevola aemula ‘Scalora Saphira’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Vēdekļpuķe ar vēdekļveida, parasti zili violetiem ziediem un nokarenu augumu. Piemērota piekaramiem podiem un balkona kastēm. Saule vai gaiša pusēna, silts laiks, vienmērīgs mitrums un laba drenāža; nav salcietīga.",
+      "image": "images/image23.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Vēdekļveida, asimetrisks",
+        "Auga tips": "Viengadīga / saljutīga",
+        "Gaisma": "Saule vai gaiša pusēna",
+        "Pielietojums": "Podiem, iekarināmiem podiem"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Pelargonium peltatum ‘Ville de Paris’ — sarkanā",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Nokarenā efejpelargonija ar sarkaniem ziediem, piemērota balkona kastēm un piekaramiem podiem. Vajadzīga saule, silta vieta un labi drenēts substrāts. Pirms salnām ienest gaišā, vēsā telpā.",
+      "image": "images/image23.jpg",
+      "details": {
+        "Krāsa": "Nav norādīta",
+        "Zieda forma": "Vienkāršs, čemuros",
+        "Auga tips": "Viengadīga āra sezonā; telpās pārziemināma",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, iekarināmiem podiem"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Pelargonium zonale ‘Survivor Idols Rosalinda’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Stāva zonālā pelargonija. Saulaina vieta, silts laiks, drenēts substrāts un mērena laistīšana. Noņemt noziedējušās ziedkopas; sargāt no salnām.",
+      "image": "images/image23.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs, čemuros",
+        "Auga tips": "Viengadīga āra sezonā; telpās pārziemināma",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, dobēm, balkona kastēm"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Pelargonium zonale ‘Survivor Idols Rosalinda Red’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Zonālās pelargonijas sarkanā variācija. Piemērota saulainiem podiem un dobju stādījumiem. Laistīt pie saknēm, ļaut virskārtai apžūt, regulāri mēslot ziedošiem augiem.",
+      "image": "images/image23.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs, čemuros",
+        "Auga tips": "Viengadīga āra sezonā; telpās pārziemināma",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, dobēm, balkona kastēm"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Pelargonium zonale ‘Grandeur Deco Appleblossom’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Zonālā pelargonija ar ābeļziedu toņiem — parasti maigi rozā/baltiem ziediem. Saulaina vieta un drenēts substrāts; regulāra noziedējušo ziedu noņemšana palīdz saglabāt glītu izskatu.",
+      "image": "images/image23.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs, čemuros",
+        "Auga tips": "Viengadīga āra sezonā; telpās pārziemināma",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, dobēm"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Pelargonium zonale ‘Antik Violet’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Zonālā pelargonija ar violetu vai antīki violetu ziedu toni. Audzēt saulē, drenētā augsnē; laistīt mēreni un nepārlaistīt. Pārziemināt gaišā, no sala pasargātā vietā.",
+      "image": "images/image23.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs, čemuros",
+        "Auga tips": "Viengadīga āra sezonā; telpās pārziemināma",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, dobēm"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Petunia atkinsiana ‘Tumbelina Bella’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Pildziedu Tumbelina grupas nokarena petūnija. Piemērota piekaramiem podiem un balkona kastēm. Vajadzīga pilna saule, barības vielām bagāts, labi drenēts substrāts, regulāra laistīšana un mēslošana.",
+      "image": "images/image23.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Pildīts",
+        "Auga tips": "Viengadīga",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, iekarināmiem podiem, balkona kastēm"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Petunia atkinsiana ‘Tumbelina Compact Scarlet Ripple’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompaktāka Tumbelina petūnija ar koši sarkanu, viļņotu/pildītu ziedu rakstu. Saulaina vieta, bagātīgs substrāts, vienmērīgs mitrums un regulāra mēslošana.",
+      "image": "images/image23.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Pildīts, viļņotas ziedlapas",
+        "Auga tips": "Viengadīga",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, iekarināmiem podiem"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Petunia atkinsiana ‘Tumbelina Sophia’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Pildziedu Tumbelina grupas petūnija. Audzēt saulē, auglīgā, labi drenētā substrātā. Piekaramajos podos nepieciešama bieža laistīšana karstā laikā un regulāra barošana.",
+      "image": "images/image23.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Pildīts",
+        "Auga tips": "Viengadīga",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, iekarināmiem podiem"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Petunia atkinsiana ‘Mini Vista Coral’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompakta, bagātīgi ziedoša petūnija koraļļu tonī. Piemērota podiem, kastēm un dobju priekšplānam. Pilna saule, drenēts substrāts, regulāra laistīšana un mēslošana.",
+      "image": "images/image23.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs, piltuvveida",
+        "Auga tips": "Viengadīga",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, balkona kastēm, dobēm"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Nokarenie gurķi podos",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Gurķu audzēšana piekaramos vai paaugstinātos traukos ļauj dzinumiem nokarāties pāri poda malai. Vajadzīgs liels trauks ar drenāžas caurumiem, silta un saulaina vieta, barības vielām bagāts substrāts un pastāvīgs mitrums. Sargāt no aukstuma.",
+      "image": "images/image24.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Dzelteni ziedi; ēdami augļi",
+        "Auga tips": "Viengadīgs dārzenis",
+        "Gaisma": "Saulainām, siltām vietām",
+        "Pielietojums": "Podiem, balkoniem, siltumnīcām"
+      },
+      "safety": "",
+      "category": "Dārzeņi podiem"
+    },
+    {
+      "name": "Nokarenie ķiršu tomāti podos",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Tomāti ar nokareniem dzinumiem piemēroti lieliem podiem un piekaramiem traukiem. Vajadzīga pilna saule, silta vieta, liels substrāta tilpums, regulāra laistīšana un tomātiem paredzēts mēslojums.",
+      "image": "images/image24.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Dzelteni ziedi; ķiršu tipa augļi",
+        "Auga tips": "Viengadīgs dārzenis",
+        "Gaisma": "Saulainām, siltām vietām",
+        "Pielietojums": "Podiem, terasēm, balkoniem"
+      },
+      "safety": "",
+      "category": "Dārzeņi podiem"
+    },
+    {
+      "name": "Lycopersicon lycopersicum ‘Tiny Temptations Orange’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Kompakts ķiršu tomātu tips ar oranžiem, maziem augļiem, piemērots traukiem un terasēm. Saulaina, silta vieta, liels pods, vienmērīgs mitrums un regulāra barošana.",
+      "image": "images/image2.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Dzelteni ziedi; mazi apaļi augļi",
+        "Auga tips": "Viengadīgs dārzenis",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, terasēm"
+      },
+      "safety": "",
+      "category": "Dārzeņi podiem"
+    },
+    {
+      "name": "Lycopersicon lycopersicum ‘Tiny Temptations Red’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "‘Tiny Temptations’ sērijas sarkano augļu variants. Piemērots audzēšanai podos saulainā vietā. Neļaut substrātam pilnībā izžūt, bet nodrošināt labu drenāžu; regulāri piebarot augļu veidošanās laikā.",
+      "image": "images/image9.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Dzelteni ziedi; mazi apaļi augļi",
+        "Auga tips": "Viengadīgs dārzenis",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, terasēm"
+      },
+      "safety": "",
+      "category": "Dārzeņi podiem"
+    },
+    {
+      "name": "Coreopsis verticillata ‘Chorasa’ — mieturu brūnactiņa",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Smalks, gaisīgs lapojums un margrietiņveida ziedi. Parasti brūnactiņas labi aug saulē, drenētā augsnē un panes sausumu pēc iesakņošanās.",
+      "image": "images/image17.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Margrietiņveida kurvīši",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, apmalēm"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Coreopsis grandiflora ‘Early Sunrise’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Lielziedu brūnactiņa ar dzelteniem, bieži pildītiem ziediem. Saulaina vieta un labi drenēta augsne; regulāra noziedējušo ziedu noņemšana paildzina ziedēšanu.",
+      "image": "images/image17.jpg",
+      "details": {
+        "Krāsa": "Dzeltena",
+        "Zieda forma": "Pildīts / daļēji pildīts, margrietiņveida",
+        "Auga tips": "Ziemciete, reizēm īsmūžīga",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, apmalēm"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Sudrabainā dihondra",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Dekoratīvs, nokarens lapaugs ar sudrabainām, apaļām lapām, ko audzē traukos un kombinācijās ar ziedošiem vasaras augiem. Vislabāk aug saulē vai vieglā pusēnā, labi drenētā substrātā. Sals to bojā.",
+      "image": "images/image6.jpg",
+      "details": {
+        "Krāsa": "Sudrabaini pelēks",
+        "Zieda forma": "Dekoratīvs lapaugs",
+        "Auga tips": "Viengadīga āra sezonā",
+        "Gaisma": "Saule vai gaiša pusēna",
+        "Pielietojums": "Podiem, iekarināmiem podiem, kompozīcijām"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Zemene nokarenā Fragaria ananassa ‘Summer Breeze Rose’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Dekoratīva un ražojoša dārza zemene ar rozā ziediem un nokareniem dzinumiem. Piemērota piekaramiem podiem un balkona traukiem. Vajadzīga saule, auglīgs substrāts, vienmērīgs mitrums un regulāra barošana.",
+      "image": "images/image25.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs, piecas ziedlapas",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, iekarināmiem podiem"
+      },
+      "safety": "",
+      "category": "Zemenes"
+    },
+    {
+      "name": "Zemene nokarenā Fragaria × ananassa ‘Ruby Ann’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Nokarenā zemene ar dekoratīviem ziediem un augļiem; piemērota podiem un piekaramiem traukiem. Saulaina vieta, labs drenāžas slānis un regulāra laistīšana.",
+      "image": "images/image25.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs, piecas ziedlapas",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, iekarināmiem podiem"
+      },
+      "safety": "",
+      "category": "Zemenes"
+    },
+    {
+      "name": "Dievkociņš (Artemisia abrotanum)",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Aromātisks, pelēcīgi zaļš puskrūms ar smalki dalītu lapojumu un izteiktu aromātu. Vislabāk aug saulē, vieglā, labi drenētā augsnē. Pēc iesakņošanās panes sausumu; pavasarī var apgriezt, lai uzturētu kompaktu formu.",
+      "image": "images/image22.jpg",
+      "details": {
+        "Krāsa": "Pelēcīgi zaļa",
+        "Zieda forma": "Sīki kurvīši skarās",
+        "Auga tips": "Puskrūms",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Aromātiskiem stādījumiem, dobēm"
+      },
+      "safety": "",
+      "category": "Krūmi un aromātiskie augi"
+    },
+    {
+      "name": "Nemesia hybrida ‘Lyric Cherrypa’",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Vasaras puķe ar daudziem nelieliem, divlūpju ziediem; audzē traukos un dobju priekšplānā. Patīk saule vai gaiša pusēna un vienmērīgi mitrs, labi drenēts substrāts. Sargāt no stipra karstuma un salnām.",
+      "image": "images/image21.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Divlūpju, nelieli ziedi",
+        "Auga tips": "Viengadīga",
+        "Gaisma": "Saule vai gaiša pusēna",
+        "Pielietojums": "Podiem, dobēm"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Verbenas",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Verbēnas ir bagātīgi ziedošas vasaras puķes, bieži ar plakaniem ziedu čemuriem. Saulaina vieta, silts laiks, labi drenēts substrāts un regulāra laistīšana traukos.",
+      "image": "images/image21.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Nelieli ziedi čemuros",
+        "Auga tips": "Atkarībā no sugas; dārza sortimentā bieži viengadīga",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, podiem, iekarināmiem podiem"
+      },
+      "safety": "",
+      "category": "Vasaras puķes un podaugi"
+    },
+    {
+      "name": "Ģipsenes jeb plīvurpuķes",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Gaisīgas puķes ar daudziem sīkiem ziediem. Skarainajai ģipsenei vajadzīga saule un ļoti laba drenāža; piemērota dobēm un griezto ziedu kompozīcijām.",
+      "image": "images/image19.jpg",
+      "details": {
+        "Krāsa": "Zaļa līdz pelēcīgi zaļa",
+        "Zieda forma": "Sīki ziedi skarās",
+        "Auga tips": "Ziemciete vai viengadīga atkarībā no sugas",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Dobēm, grieztiem ziediem"
+      },
+      "safety": "",
+      "category": "Audzēšana un dārza padomi"
+    },
+    {
+      "name": "Monardas",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Monardas jeb bišu balzami veido aromātisku lapojumu un spurainas ziedu galviņas. Patīk saule vai pusēna un mitrumu saglabājoša augsne. Nodrošināt gaisa cirkulāciju, lai mazinātu miltrasu.",
+      "image": "images/image9.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Spuraini ziedi galviņās",
+        "Auga tips": "Ziemciete",
+        "Gaisma": "Saule vai pusēna",
+        "Pielietojums": "Dobēm, apputeksnētāju dārziem"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Pelargonijas",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Pelargonijas ir siltummīlošas vasaras puķes podiem, kastēm un dobēm. Lielākoties vajag sauli, labi drenētu substrātu un mērenu laistīšanu. Pirms salnām ienest bezsala telpā.",
+      "image": "images/image23.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs vai pildīts, čemuros",
+        "Auga tips": "Viengadīga āra sezonā; telpās pārziemināma",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, balkona kastēm"
+      },
+      "safety": "",
+      "category": "Audzēšana un dārza padomi"
+    },
+    {
+      "name": "Petūnijas",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Petūnijas ir bagātīgi ziedošas vasaras puķes, īpaši piemērotas podiem un iekarināmiem traukiem. Vajag sauli, auglīgu substrātu, regulāru laistīšanu un mēslošanu.",
+      "image": "images/image21.jpg",
+      "details": {
+        "Krāsa": "Zaļa",
+        "Zieda forma": "Vienkāršs vai pildīts",
+        "Auga tips": "Viengadīga",
+        "Gaisma": "Saulainām vietām",
+        "Pielietojums": "Podiem, iekarināmiem podiem, balkona kastēm"
+      },
+      "safety": "",
+      "category": "Audzēšana un dārza padomi"
+    },
+    {
+      "name": "Koku, krūmu, lavandu, izopu un citu augu spraudeņu sagatavošana",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Spraudeņus ņem no veseliem mātesaugiem. Mīkstos spraudeņus parasti ņem pavasarī/vasaras sākumā, puskoksnainos — vasaras vidū vai beigās, koksnainos — miera periodā. Izmanto tīru, gaisu caurlaidīgu, viegli mitru substrātu un izvairies no pārmitruma.",
+      "image": "images/image4.jpg",
+      "details": {
+        "Krāsa": "—",
+        "Zieda forma": "—",
+        "Auga tips": "Pavairošanas metode",
+        "Gaisma": "Atkarīgs no mātesauga",
+        "Pielietojums": "Pavairošanai"
+      },
+      "safety": "",
+      "category": "Audzēšana un dārza padomi"
+    },
+    {
+      "name": "Puķes un krūmi, kas labi aug ēnā",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Ēnai piemērotas astilbes, prīmulas un daļa monardu; sausā ēnā izvēle ir ierobežotāka nekā mitrā ēnā. Pirms stādīšanas novērtēt, vai ēna ir gaiša, daļēja vai dziļa un vai augsne saglabā mitrumu.",
+      "image": "images/image11.jpg",
+      "details": {
+        "Krāsa": "Dažādas",
+        "Zieda forma": "Dažādi",
+        "Auga tips": "Dažādi",
+        "Gaisma": "Ēna vai pusēna — atkarībā no auga",
+        "Pielietojums": "Ēnainām dobēm"
+      },
+      "safety": "",
+      "category": "Ziemcietes"
+    },
+    {
+      "name": "Ziemcietības zonas",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Ziemcietības zonas raksturo vidējās ikgadējās minimālās temperatūras, nevis garantē auga izdzīvošanu. Latvijā būtiski ir arī ziemas mitrums, atkušņi, vējš, sniega sega, augsnes drenāža un iesakņošanās.",
+      "image": "images/image18.jpg",
+      "details": {
+        "Krāsa": "—",
+        "Zieda forma": "—",
+        "Auga tips": "—",
+        "Gaisma": "—",
+        "Pielietojums": "Stādījumu plānošanai"
+      },
+      "safety": "",
+      "category": "Audzēšana un dārza padomi"
+    },
+    {
+      "name": "Viss kas par puķēm",
+      "caption": "Botānisks vizuāls piemērs",
+      "description": "Pirms stādīšanas izvērtēt sauli/ēnu, augsnes tipu un drenāžu. Pēc iestādīšanas laistīt dziļi, bet atbilstoši sugas vajadzībām. Mulčēt, lai mazinātu izžūšanu un nezāles, neatstājot mulču pie stublāja.",
+      "image": "images/image23.jpg",
+      "details": {
+        "Krāsa": "—",
+        "Zieda forma": "—",
+        "Auga tips": "—",
+        "Gaisma": "—",
+        "Pielietojums": "Vispārīgai dārza kopšanai"
+      },
+      "safety": "",
+      "category": "Audzēšana un dārza padomi"
+    }
+  ],
+  "contact": {
+    "phone": "22013134",
+    "email": "laima209@gmail.com",
+    "facebook": "https://facebook.com/profile.php?id=100013696621800"
+  }
+}
